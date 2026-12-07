@@ -1,0 +1,31 @@
+=========================
+RHEL 10 SYSTEM HEALTH REPORT - Sun Dec  6 10:00:01 PM EST 2026
+Hostname: linuxlearner
+=========================
+
+--- [1] DISK UTILIZATION  ---
+Filesystem             Size  Used Avail Use% Mounted on
+/dev/mapper/rhel-root   34G  6.2G   28G  19% /
+/dev/nvme0n1p2         2.0G  436M  1.6G  22% /boot
+
+--- [2] MEMORY & SWAP USAGE ---
+               total        used        free      shared  buff/cache   available
+Mem:            7646        1597        5598          17         713        6048
+Swap:           4095           0        4095
+
+--- [3] NETWORK INTERFACES ---
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+ens160           UP             192.168.159.128/24 fe80::20c:29ff:fe59:1d33/64 
+
+---[4] CRITICAL SERVICES STATUS---
+active
+active
+active
+
+---[5] RECENT SYSTEM ERRORS---
+Dec 06 21:03:47 linuxlearner kernel: piix4_smbus 0000:00:07.3: SMBus base address uninitialized - upgrade BIOS or use force_addr=0xaddr
+Dec 06 21:03:47 linuxlearner systemd[1]: Failed to mount run-vmblock\x2dfuse.mount - VMware vmblock Fuse Mount.
+Dec 06 21:03:48 linuxlearner alsactl[1399]: alsa-lib main.c:1804:(snd_use_case_mgr_open) [error.ucm] failed to import hw:0 use case configuration -2
+Dec 06 21:05:37 linuxlearner gdm-password][3083]: gkr-pam: unable to locate daemon control file
+Dec 06 21:05:40 linuxlearner systemd[3096]: Failed to start app-gnome-gnome\x2dkeyring\x2dsecrets-3208.scope - Application launched by gnome-session-binary.
+
